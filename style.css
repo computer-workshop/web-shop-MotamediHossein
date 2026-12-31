@@ -551,3 +551,7 @@ footer a {
         width: 100%;
     }
 }
+/* بهبود ظاهر اسکرول صفحه */
+html {
+    scroll-behavior: smooth;
+}

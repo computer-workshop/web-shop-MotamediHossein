@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جزئیات محصول | پاییز</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>
+                <a href="index.html" class="brand-link">
+                    <img src="images/logo.png" alt="" class="site-logo">
+                    <span>پاییز</span>
+                </a>
+            </h1>
+            <button type="button" id="menu-toggle" aria-label="باز کردن منو">☰</button>
+            <nav id="main-nav">
+                <a href="index.html" >خانه</a>
+                <a href="products.html" class="active">محصولات</a>
+                <a href="cart.html" >سبد خرید</a>
+                <a href="orders.html" >سفارش‌های من</a>
+            </nav>
+            <a class="cart" href="cart.html" aria-label="سبد خرید">🛒 <span id="cart-count">2</span></a>
+        </div>
+    </header>
+    <main class="page-container">
+        <p class="breadcrumb">
+            <a href="index.html">خانه</a> /
+            <a href="products.html">محصولات</a> /
+            عقاید یک دلقک
+        </p>
+
+        <section class="product-details">
+            <img id="detail-image" src="images/aqayed-clown.jpg" alt="جلد کتاب عقاید یک دلقک">
+            <div class="product-info">
+                <h2 id="detail-name">عقاید یک دلقک</h2>
+                <p id="detail-author">هاینریش بل</p>
+                <p id="detail-price">۱۵۰٬۰۰۰ تومان</p>
+                <p>وضعیت موجودی: موجود</p>
+                <p id="detail-description">این کتاب از آثار شناخته‌شده هاینریش بل است و داستان زندگی یک دلقک را روایت می‌کند.</p>
+
+                <div class="form-group">
+                    <label for="cover-type">نوع جلد</label>
+                    <select id="cover-type" name="cover-type">
+                        <option value="paperback">شومیز</option>
+                        <option value="hardcover">گالینگور</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="quantity">تعداد</label>
+                    <input type="number" id="quantity" name="quantity" min="1" max="5" value="1">
+                </div>
+                <button type="button" class="main-button" id="detail-add-cart">افزودن به سبد خرید</button>
+            </div>
+        </section>
+
+        <section class="specifications">
+            <h2>مشخصات محصول</h2>
+            <table>
+                <tr><th>نام کتاب</th><td>عقاید یک دلقک</td></tr>
+                <tr><th>نویسنده</th><td>هاینریش بل</td></tr>
+                <tr><th>دسته‌بندی</th><td>رمان و داستان</td></tr>
+                <tr><th>نوع محصول</th><td>نسخه چاپی</td></tr>
+                <tr><th>وضعیت موجودی</th><td>موجود</td></tr>
+                <tr><th>قیمت</th><td>۱۵۰٬۰۰۰ تومان</td></tr>
+            </table>
+        </section>
+
+
+    </main>
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">خانه</a>
+            <a href="products.html">محصولات</a>
+            <a href="cart.html">سبد خرید</a>
+            <a href="orders.html">سفارش‌های من</a>
+        </div>
+        <p>تمامی حقوق محفوظ است.</p>
+        <p>سازنده: حسین معتمدی نیا | شماره دانشجویی: 405522148</p>
+        <a href="https://github.com/" target="_blank" rel="noopener">صفحه گیت‌هاب</a>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/product.js"></script>
+</body>
+</html>

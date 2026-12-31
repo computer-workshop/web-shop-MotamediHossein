@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محصولات | پاییز</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>
+                <a href="index.html" class="brand-link">
+                    <img src="images/logo.png" alt="" class="site-logo">
+                    <span>پاییز</span>
+                </a>
+            </h1>
+            <button type="button" id="menu-toggle" aria-label="باز کردن منو">☰</button>
+            <nav id="main-nav">
+                <a href="index.html" >خانه</a>
+                <a href="products.html" class="active">محصولات</a>
+                <a href="cart.html" >سبد خرید</a>
+                <a href="orders.html" >سفارش‌های من</a>
+            </nav>
+            <a class="cart" href="cart.html" aria-label="سبد خرید">🛒 <span id="cart-count">2</span></a>
+        </div>
+    </header>
+    <main class="page-container">
+        <p class="breadcrumb"><a href="index.html">خانه</a> / محصولات</p>
+        <h2>همه محصولات</h2>
+        <section class="toolbar">
+            <label for="search">جست‌وجوی کتاب</label>
+            <input type="search" id="search" placeholder="نام کتاب را وارد کنید">
+            <div class="filter-buttons">
+                <button type="button" data-category="all">همه</button>
+                <button type="button" data-category="novel">رمان و داستان</button>
+                <button type="button" data-category="psychology">روانشناسی</button>
+                <button type="button" data-category="philosophy">تاریخی و فلسفی</button>
+            </div>
+        </section>
+        <section class="products">
+            <article class="product-card" data-id="1" data-category="novel philosophy" data-name="عقاید یک دلقک" data-price="150000" data-author="هاینریش بل">
+                <span class="discount">تخفیف</span>
+                <a class="detail-link" href="product.html">
+                    <img src="images/aqayed-clown.jpg" alt="جلد کتاب عقاید یک دلقک">
+                    <h3>عقاید یک دلقک</h3>
+                </a>
+                <p>نویسنده: هاینریش بل</p>
+                <p class="old-price">قیمت قبلی: <del>۱۸۰٬۰۰۰ تومان</del></p>
+                <p>قیمت: ۱۵۰٬۰۰۰ تومان</p>
+                
+            
+                <a class="main-button detail-link" href="product.html">مشاهده محصول</a>
+                <button type="button" class="add-cart-button">افزودن به سبد</button>
+            </article>
+            <article class="product-card" data-id="2" data-category="novel psychology" data-name="شغل پدر" data-price="160000" data-author="فلوریان زلر">
+                
+                <a class="detail-link" href="product.html">
+                    <img src="images/fathers-job.jpg" alt="جلد کتاب شغل پدر">
+                    <h3>شغل پدر</h3>
+                </a>
+                <p>نویسنده: فلوریان زلر</p>
+                
+                <p>قیمت: ۱۶۰٬۰۰۰ تومان</p>
+                
+            
+                <a class="main-button detail-link" href="product.html">مشاهده محصول</a>
+                <button type="button" class="add-cart-button">افزودن به سبد</button>
+            </article>
+            <article class="product-card" data-id="3" data-category="novel psychology" data-name="مغازه خودکشی" data-price="170000" data-author="ژان تولی">
+                <span class="discount">تخفیف</span>
+                <a class="detail-link" href="product.html">
+                    <img src="images/suicide-shop.jpg" alt="جلد کتاب مغازه خودکشی">
+                    <h3>مغازه خودکشی</h3>
+                </a>
+                <p>نویسنده: ژان تولی</p>
+                <p class="old-price">قیمت قبلی: <del>۱۹۰٬۰۰۰ تومان</del></p>
+                <p>قیمت: ۱۷۰٬۰۰۰ تومان</p>
+                
+            
+                <a class="main-button detail-link" href="product.html">مشاهده محصول</a>
+                <button type="button" class="add-cart-button">افزودن به سبد</button>
+            </article>
+            <article class="product-card" data-id="4" data-category="novel" data-name="جاناتان مرغ دریایی" data-price="140000" data-author="ریچارد باخ">
+                
+                <a class="detail-link" href="product.html">
+                    <img src="images/jonathan-livingston.jpg" alt="جلد کتاب جاناتان مرغ دریایی">
+                    <h3>جاناتان مرغ دریایی</h3>
+                </a>
+                <p>نویسنده: ریچارد باخ</p>
+                
+                <p>قیمت: ۱۴۰٬۰۰۰ تومان</p>
+                
+            
+                <a class="main-button detail-link" href="product.html">مشاهده محصول</a>
+                <button type="button" class="add-cart-button">افزودن به سبد</button>
+            </article>
+            <article class="product-card" data-id="5" data-category="novel psychology philosophy" data-name="بیگانه" data-price="170000" data-author="آلبر کامو">
+                
+                <a class="detail-link" href="product.html">
+                    <img src="images/stranger.jpg" alt="جلد کتاب بیگانه">
+                    <h3>بیگانه</h3>
+                </a>
+                <p>نویسنده: آلبر کامو</p>
+                
+                <p>قیمت: ۱۷۰٬۰۰۰ تومان</p>
+                
+            
+                <a class="main-button detail-link" href="product.html">مشاهده محصول</a>
+                <button type="button" class="add-cart-button">افزودن به سبد</button>
+            </article>
+            <article class="product-card" data-id="6" data-category="novel" data-name="پیرمرد و دریا" data-price="150000" data-author="ارنست همینگوی">
+                
+                <a class="detail-link" href="product.html">
+                    <img src="images/old-man-sea.jpg" alt="جلد کتاب پیرمرد و دریا">
+                    <h3>پیرمرد و دریا</h3>
+                </a>
+                <p>نویسنده: ارنست همینگوی</p>
+                
+                <p>قیمت: ۱۵۰٬۰۰۰ تومان</p>
+                
+            
+                <a class="main-button detail-link" href="product.html">مشاهده محصول</a>
+                <button type="button" class="add-cart-button">افزودن به سبد</button>
+            </article>
+            <article class="product-card" data-id="7" data-category="novel philosophy" data-name="۱۹۸۴" data-price="180000" data-author="جورج اورول">
+                <span class="discount">تخفیف</span>
+                <a class="detail-link" href="product.html">
+                    <img src="images/1984.jpg" alt="جلد کتاب ۱۹۸۴">
+                    <h3>۱۹۸۴</h3>
+                </a>
+                <p>نویسنده: جورج اورول</p>
+                <p class="old-price">قیمت قبلی: <del>۲۰۰٬۰۰۰ تومان</del></p>
+                <p>قیمت: ۱۸۰٬۰۰۰ تومان</p>
+                
+            
+                <a class="main-button detail-link" href="product.html">مشاهده محصول</a>
+                <button type="button" class="add-cart-button">افزودن به سبد</button>
+            </article>
+            <article class="product-card" data-id="8" data-category="novel psychology" data-name="طاعون" data-price="180000" data-author="آلبر کامو">
+                
+                <a class="detail-link" href="product.html">
+                    <img src="images/plague.jpg" alt="جلد کتاب طاعون">
+                    <h3>طاعون</h3>
+                </a>
+                <p>نویسنده: آلبر کامو</p>
+                
+                <p>قیمت: ۱۸۰٬۰۰۰ تومان</p>
+                
+            
+                <a class="main-button detail-link" href="product.html">مشاهده محصول</a>
+                <button type="button" class="add-cart-button">افزودن به سبد</button>
+            </article>
+            <article class="product-card" data-id="9" data-category="novel" data-name="قمارباز" data-price="170000" data-author="فئودور داستایفسکی">
+                
+                <a class="detail-link" href="product.html">
+                    <img src="images/gambler.jpg" alt="جلد کتاب قمارباز">
+                    <h3>قمارباز</h3>
+                </a>
+                <p>نویسنده: فئودور داستایفسکی</p>
+                
+                <p>قیمت: ۱۷۰٬۰۰۰ تومان</p>
+                
+            
+                <a class="main-button detail-link" href="product.html">مشاهده محصول</a>
+                <button type="button" class="add-cart-button">افزودن به سبد</button>
+            </article>
+            <p id="no-result" style="display:none;">محصولی یافت نشد.</p>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">خانه</a>
+            <a href="products.html">محصولات</a>
+            <a href="cart.html">سبد خرید</a>
+            <a href="orders.html">سفارش‌های من</a>
+        </div>
+        <p>تمامی حقوق محفوظ است.</p>
+        <p>سازنده: حسین معتمدی نیا | شماره دانشجویی: 405522148</p>
+        <a href="https://github.com/" target="_blank" rel="noopener">صفحه گیت‌هاب</a>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>

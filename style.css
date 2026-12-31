@@ -551,3 +551,12 @@ footer a {
         width: 100%;
     }
 }
+/* بهبود ظاهر اسکرول صفحه */
+html {
+    scroll-behavior: smooth;
+}
+/* بهبود نمایش تصاویر محصولات */
+img {
+    max-width: 100%;
+    height: auto;
+}

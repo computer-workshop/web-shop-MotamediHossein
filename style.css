@@ -555,3 +555,8 @@ footer a {
 html {
     scroll-behavior: smooth;
 }
+/* بهبود نمایش تصاویر محصولات */
+img {
+    max-width: 100%;
+    height: auto;
+}
